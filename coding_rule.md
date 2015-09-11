@@ -350,6 +350,8 @@ NSString *hogeString = [NSString stringWithFormat:@“%@“
 
 ```
 
+##for文の書き方
+
 良い例
 
 ```objective-c
