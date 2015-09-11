@@ -13,5 +13,6 @@
 
 ## coding rule ##
 
-* こちらを参照
-* https://bitbucket.org/takuji_nightley/dev_nightley/wiki/coding_rurle
+  こちらを参照
+ 
+  https://github.com/takujifunao/dev_nightley/wiki/coding_rule
