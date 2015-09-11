@@ -29,13 +29,15 @@
 
 UI***の場合
 
-```
+```objective-c
+
 UIButton *addHogeButton;
 
 NS***
 
 NSMutableArray *gettingHogeMutableArray;
-```objective-c
+
+```
 
 悪い例
 
