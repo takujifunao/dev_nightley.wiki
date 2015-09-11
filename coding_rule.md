@@ -1,3 +1,10 @@
+##ルール
+
+1. 何をしているかわかるコメントは残さない
+2. ヘッダーファイル（.h）には公開するインスタンスのみ置くこと
+3. 行の文字数80文字？
+4. タブは半角スペース4字文
+5. UIButtonのActionは必ずソースで指定してください
 
 ##モジュールの明示的インポート
 
@@ -343,27 +350,25 @@ NSString *hogeString = [NSString stringWithFormat:@“%@“
 
 ```
 
-##ルール
-
-1. 何をしているかわかるコメントは残さない
-
-.hには公開するインスタンスのみ置くこと
-
-行の文字数80文字？
-
-タブは半角スペース4字文
-
-UIButtonのActionは必ずソースで指定してください
-
 良い例
+
+```objective-c
+
 NSArray *array = @[@“abc”,@“Hoge”,@“HogeHoge"];
 int count = array.count;
 for(int i = 0 ; i < count; ++i){
      NSLog(@“%@“,[array objectAtIndex:i]);
 }
 
+```
+
 悪い例
+
+```objective-c
+
 NSArray *array = @[@“abc”,@“Hoge”,@“HogeHoge"];
 for(int i = 0 ; i <array.count; i++){
      NSLog(@“%@“,[array objectAtIndex:i]);
 }
+
+```
