@@ -6,9 +6,11 @@
 ```objective-c
 
 #pragma mark -Framework
+
 @import  UIKit;
 
 #pragma mark -View
+
 #import “HogeViewController.h"
 #import “HogeHogeViewController.h"
 
@@ -23,9 +25,11 @@
 ```objective-c
 
 #pragma mark -Framework
+
 #import <UIKit.h>;
 
 #pragma mark -View
+
 #import “HogeViewController.h"
 #import “HogeHogeViewController.h"
 
@@ -36,6 +40,8 @@
 ```
 
 ##変数名の付け方
+
+何を表す変数なのかを明示的に表現する
 
 ###UI***の場合
 
@@ -73,6 +79,11 @@ NSMutableArray *array;
 
 ```
 ##ローカルクラスインスタンス
+
+プロパティには属性を明示的に設定する
+
+![参考URL](http://qiita.com/uasi/items/80660f9aa20afaf671f3)
+
 
 良い例
 
