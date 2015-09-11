@@ -37,9 +37,9 @@
 
 ##変数名の付け方
 
-良い例
-
 ###UI***の場合
+
+良い例
 
 ```objective-c
 
@@ -53,7 +53,7 @@ NSMutableArray *gettingHogeMutableArray;
 
 悪い例
 
-UI***の場合
+```objective-c
 
 UIButton *button;
 
@@ -61,7 +61,7 @@ NS***
 
 NSMutableArray *array;
 
-
+```
 
 
 
