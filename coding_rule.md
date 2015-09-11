@@ -45,7 +45,21 @@
 
 UIButton *addHogeButton;
 
-NS***
+```
+
+悪い例
+
+```objective-c
+
+UIButton *button;
+
+```
+
+###NS***
+
+良い例
+
+```objective-c
 
 NSMutableArray *gettingHogeMutableArray;
 
@@ -55,19 +69,14 @@ NSMutableArray *gettingHogeMutableArray;
 
 ```objective-c
 
-UIButton *button;
-
-NS***
-
 NSMutableArray *array;
 
 ```
-
-
-
-ローカルクラスインスタンス
+##ローカルクラスインスタンス
 
 良い例
+
+```objective-c
 
 @interface Hoge:NSObject
 
@@ -76,7 +85,11 @@ NSMutableArray *array;
 
 @end
 
+```
+
 悪い例
+
+```objective-c
 
 @interface Hoge:NSObject{
      NSMutableString *hogeMutableString;
@@ -84,6 +97,8 @@ NSMutableArray *array;
 }
 
 @end
+
+```
 
 リテラル
 
