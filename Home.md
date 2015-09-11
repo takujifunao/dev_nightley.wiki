@@ -6,6 +6,7 @@
 ## github ##
 
   こちらを参照
+
   https://github.com/takujifunao/dev_nightley/wiki/Github_for_ios
 
 
