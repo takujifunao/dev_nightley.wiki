@@ -2,7 +2,7 @@
 
 ソースコードの管理＆チケットの管理にはbitbucketを使用します。
 
-
+https://github.com/takujifunao/dev_nightley/wiki/Github_for_ios
 
 
 
