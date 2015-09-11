@@ -7,7 +7,6 @@
 
 
 ## github ##
-_________________________
 
 * こちらを参照
 * https://bitbucket.org/takuji_nightley/dev_nightley/wiki/Github%20for%20iOS
@@ -17,7 +16,6 @@ _________________________
 
 
 ## coding rule ##
-_________________________
 
 * こちらを参照
 * https://bitbucket.org/takuji_nightley/dev_nightley/wiki/coding_rurle
