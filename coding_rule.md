@@ -111,57 +111,93 @@ NSMutableArray *array;
 
 ```
 
-リテラル
+##リテラル
 
 良い例
+
+```objective-c
 
 NSArray *hogeArray = @[@“abc”,@“Hoge”,@“HogeHoge"];
 NSDictionary *hogeDictionary = @{@“iPhone”:@“abc”,@“Android”:@“Hoge”};
 NSNumber *boolNumber = @YES;
 NSNumber *intNumber = @123;
 
-nilを追加したい場合
+```
+
+##nilを追加したい場合
+
+良い例
+
+```objective-c
 
 NSMutableArray *hogeMutableArray = [hogeArray mutableCopy];
 [hogeMutableArray addObject:[NSNull null]];
 
+```
+
 悪い例
+
+```objective-c
 
 NSArray *hogeArray = [NSArray arrayWithObject:@“abc”,@“Hoge”,@“HogeHoge”,nil];
 
+```
 
-悪い例
-
-メッソドの書き方
+##メッソドの書き方
 
 良い例
+
+```objective-c
 
 - (void)getimageWithURL(NSURL*)url;
 
+```
+
 悪い例
+
+```objective-c
 
 -(void)getimageWithURL(NSURL*)url;
 
-呼び出し方①
+```
+
+##呼び出し方①
 
 良い例
+
+```objective-c
 
 _hogeStr;
 
+```
+
 悪い例
+
+```objective-c
 
 self.hogeStr;
 
-呼び出し方②
+```
+
+##呼び出し方②
 
 良い例
 
+```objective-c
+
 _hogeStr.length;
 
+```
+
 悪い例
+
+```objective-c
+
 [_hogeStr length];
 
-if文
+```
+
+##if文
 
 良い例
 
