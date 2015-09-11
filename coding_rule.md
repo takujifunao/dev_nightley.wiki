@@ -133,6 +133,8 @@ NSNumber *intNumber = @123;
 
 ##nilを追加したい場合
 
+nilを追加する場合には、可変配列を採用し、addObjectメソッドで"null"を追加する
+
 良い例
 
 ```objective-c
@@ -152,6 +154,8 @@ NSArray *hogeArray = [NSArray arrayWithObject:@“abc”,@“Hoge”,@“HogeHog
 
 ##メソッドの書き方
 
+ちゃんとインデントをそろえる
+
 良い例
 
 ```objective-c
@@ -169,6 +173,8 @@ NSArray *hogeArray = [NSArray arrayWithObject:@“abc”,@“Hoge”,@“HogeHog
 ```
 
 ##メソッドの呼び出し方①
+
+selfメソッドは、メソッド名のみを使用する
 
 良い例
 
@@ -188,6 +194,8 @@ self.hogeStr;
 
 ##メソッドの呼び出し方②
 
+メソッド名は[]では囲わない
+
 良い例
 
 ```objective-c
@@ -205,6 +213,8 @@ _hogeStr.length;
 ```
 
 ##if文
+
+if文には{}を使用する
 
 良い例
 
