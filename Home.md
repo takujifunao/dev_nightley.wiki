@@ -12,7 +12,7 @@
 * https://bitbucket.org/takuji_nightley/dev_nightley/wiki/Github%20for%20iOS
 
 
-![画像の説明](wiki/images/01.png)
+![画像の説明](images/01.png)
 
 
 ## coding rule ##
