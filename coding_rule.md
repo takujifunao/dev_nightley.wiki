@@ -143,7 +143,7 @@ NSArray *hogeArray = [NSArray arrayWithObject:@“abc”,@“Hoge”,@“HogeHog
 
 ```
 
-##メッソドの書き方
+##メソッドの書き方
 
 良い例
 
@@ -161,7 +161,7 @@ NSArray *hogeArray = [NSArray arrayWithObject:@“abc”,@“Hoge”,@“HogeHog
 
 ```
 
-##呼び出し方①
+##メソッドの呼び出し方①
 
 良い例
 
@@ -179,7 +179,7 @@ self.hogeStr;
 
 ```
 
-##呼び出し方②
+##メソッドの呼び出し方②
 
 良い例
 
@@ -201,23 +201,41 @@ _hogeStr.length;
 
 良い例
 
+```objective-c
+
 if(!error){
      NSLog(@“success”);
 }
 
+```
+
 悪い例
 
+```objective-c
+
 if(!error) NSLog(@“success”);
+
+```
+```objective-c
 
 if(!error)
      NSLog(@“success”);
 
-悪い例を探す正規表現
+```
+
+###if文の悪い例を探す正規表現
+
+```objective-c
+
 \b(|_)if\([^\)]*\)[^\{]*;
 
-BOOL判定
+```
+
+##BOOL判定
 
 良い例
+
+```objective-c
 
 UIImage *image = nil;
 
@@ -231,7 +249,11 @@ if(hogs){
      NSLog(@“OK”);
 }
 
+```
+
 悪い例
+
+```objective-c
 
 UIImage *image = nil;
 
@@ -245,9 +267,13 @@ if(hogs==YES){
      NSLog(@“OK”);
 }
 
-座標・サイズ
+```
+
+##座標・サイズ
 
 良い例
+
+```objective-c
 
 CGRect frame = self.view.frame;
 CGFloat x = CGRectGetMinX(frame);
@@ -255,7 +281,11 @@ CGFloat y = CGRectGetMinY(frame);
 CGFloat width = CGRectGetWidth(frame);
 CGFloat height = CGRectGetHeight(frame);
 
+```
+
 悪い例
+
+```objective-c
 
 CGRect frame = self.view.frame;
 CGFloat x = frame.origin.x;
@@ -263,42 +293,59 @@ CGFloat y = frame.origin.y;
 CGFloat width = frame.size.width;
 CGFloat height = frame.size.height;
 
-改行
+```
+
+##改行
 
 長い場合”:”前のキーワードで改行する1行に1つの引数で”:”で整列させる。
 
 良い例
 
+```objective-c
+
 NSArray *hogeArray = @[@“hogehoge”,@199,];
 NSString *hogeString = [NSString stringWithFormat:@“%@“,[hogeArray
                                                             objectAtIndex:0]];
+```
 
 悪い例
+
+```objective-c
 
 NSArray *hogeArray = @[@“hogehoge”,@199,];
 NSString *hogeString = [NSString stringWithFormat:@“%@“
                                         ,[hogeArray objectAtIndex:0]];
 
+```
 
-UIButtonのアクションメソッド
+
+##UIButtonのアクションメソッド
 
 ボタンメソッドとひと目でわかる様にする
 
 良い例
 
+```objective-c
+
 - (IBAction)abcButtonMethod:(id)sender{
 
 }
 
+```
+
 悪い例
+
+```objective-c
 
 - (void)abcButtonMethod:(id)sender{
 
 }
 
-ルール
+```
 
-何をしているかわかるコメントは残さない
+##ルール
+
+1. 何をしているかわかるコメントは残さない
 
 .hには公開するインスタンスのみ置くこと
 
