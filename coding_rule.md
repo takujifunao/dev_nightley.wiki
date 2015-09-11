@@ -1,28 +1,36 @@
 良い例
 
-    #pragma mark -Framework
-    @import  UIKit;
-    
-    #pragma mark -View
-    #import “HogeViewController.h"
-    #import “HogeHogeViewController.h"
+```objective-c
 
-    #pragma mark -Method
+#pragma mark -Framework
+@import  UIKit;
 
-    #import “HogeMethod"
+#pragma mark -View
+#import “HogeViewController.h"
+#import “HogeHogeViewController.h"
+
+#pragma mark -Method
+
+#import “HogeMethod"
+
+```
 
 悪い例
 
-    #pragma mark -Framework
-    #import <UIKit.h>;
-    
-    #pragma mark -View
-    #import “HogeViewController.h"
-    #import “HogeHogeViewController.h"
+```objective-c
 
-    #pragma mark -Method
+#pragma mark -Framework
+#import <UIKit.h>;
 
-    #import “HogeMethod"
+#pragma mark -View
+#import “HogeViewController.h"
+#import “HogeHogeViewController.h"
+
+#pragma mark -Method
+
+#import “HogeMethod"
+
+```
 
 変数名の付け方
 良い例
