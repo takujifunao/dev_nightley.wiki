@@ -82,7 +82,7 @@ NSMutableArray *array;
 
 プロパティには属性を明示的に設定する
 
-![参考URL](http://qiita.com/uasi/items/80660f9aa20afaf671f3)
+[参考URL](http://qiita.com/uasi/items/80660f9aa20afaf671f3)
 
 
 良い例
