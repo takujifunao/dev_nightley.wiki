@@ -21,6 +21,11 @@ StoryBoardを使用してHelloworld!を表示しましょう。
 
 ### 完成系
 
+#### 参考URL
+
+Auto Layoutについて
+
+https://github.com/mixi-inc/iOSTraining/wiki/Auto-Layout%E5%85%A5%E9%96%80
 
 ## ②ボタンを実装する
 
