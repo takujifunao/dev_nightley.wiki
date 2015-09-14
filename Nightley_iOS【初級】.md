@@ -21,6 +21,8 @@ StoryBoardを使用してHelloworld!を表示しましょう。
 
 ### 完成系
 
+![画像の説明](images/ele01.png)
+
 #### 参考URL
 
 Auto Layoutについて
@@ -48,7 +50,7 @@ UIButtonを使用して、ボタンを押した際にUILabelに自分の名前�
 
 ### 完成系
 
-
+![画像の説明](images/ele02.png)
 
 ## ③テキストフィールドから情報を取得する機能を実装する
 
@@ -72,6 +74,7 @@ UITextFeildをつけ、ボタンを押した時にUILabelにUITextFeildの内容
 
 ### 完成系
 
+![画像の説明](images/ele03.png)
 
 ## ④UITextView(A,B)を2つ用意してAに入力した内容をBに表示する機能を実装する
 
@@ -94,3 +97,4 @@ UITextView(A,B)を2つ用意してAに入力した内容をBに表示する
 
 ### 完成系
 
+![画像の説明](images/ele04.png)
