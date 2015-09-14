@@ -54,6 +54,12 @@ UIButtonを使用して、ボタンを押した際にUILabelに自分の名前�
 
 ![画像の説明](images/ele02.png)
 
+#### 参考URL
+
+StoryboardとControllerの関連付け
+
+https://github.com/mixi-inc/iOSTraining/wiki/1.3-UIViewController1---UIViewController-%E3%81%AE%E3%82%AB%E3%82%B9%E3%82%BF%E3%83%9E%E3%82%A4%E3%82%BA(storyboard)
+
 ## ③テキストフィールドから情報を取得する機能を実装する
 
 UITextFeildをつけ、ボタンを押した時にUILabelにUITextFeildの内容を表示する
