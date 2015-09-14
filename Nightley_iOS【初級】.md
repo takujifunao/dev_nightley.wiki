@@ -28,8 +28,14 @@ UIButtonを使用して、ボタンを押した際にUILabelに自分の名前�
 
 ### 使う要素
 
+#### StoryBoard
+
 * UILabel
 * UIButton
+
+#### Controller
+
+* 任意のクラス
 
 ### 注意するポイント
 
