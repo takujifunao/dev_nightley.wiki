@@ -44,8 +44,53 @@ UIButtonを使用して、ボタンを押した際にUILabelに自分の名前�
 
 ### 注意するポイント
 
-* 左右中央に位置出来るようにAuto Layoutを有効に使用しましょう
-* 文字を中央に位置出来るように文字のセンタリングを行いましょう。
+* StoryboardとControllerの連携を正確に行いましょう。多くの場面で使われる技術になります。
+
+### 完成系
+
+
+
+## ③テキストフィールドから情報を取得する機能を実装する
+
+UITextFeildをつけ、ボタンを押した時にUILabelにUITextFeildの内容を表示する
+
+### 使う要素
+
+#### StoryBoard
+
+* UILabel
+* UIButton
+* UITextField
+
+#### Controller
+
+* 任意のクラス
+
+### 注意するポイント
+
+* ①、②と同じ
+
+### 完成系
+
+
+## ④UITextView(A,B)を2つ用意してAに入力した内容をBに表示する機能を実装する
+
+UITextView(A,B)を2つ用意してAに入力した内容をBに表示する
+
+### 使う要素
+
+#### StoryBoard
+
+* UITextView
+* UITextView
+
+#### Controller
+
+* 任意のクラス
+
+### 注意するポイント
+
+* ①、②と同じ
 
 ### 完成系
 
