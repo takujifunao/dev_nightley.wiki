@@ -1,4 +1,6 @@
-NightleyのiOS開発初級トレーニングです。
+NightleyのiOS開発初級トレーニングです。この初級では基本的なStoryBoardの使い方（AutoLayoutなどを含む）や、StoryboardとControllerの結び付けなどを覚えます。
+
+最初の第一歩が上手く行けば後は応用なので、じっくり勉強していきましょう！
 
 ## ①Hello World!を表示する
 
