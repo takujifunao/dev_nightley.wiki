@@ -111,7 +111,7 @@ objective-cには、大きく４つの配列の種類があります。
 普通の配列です。要素数を定める必要があります。
 
 ```objective-c
-#要素数６個の配列が作成される
+要素数６個の配列が作成される
 NSArray* newNSArray = @[@"はじめまして",@"こんにちは",@"こんばんは",@"久しぶり！",@"元気かい？",@"わっしょい"];
 
 ６が返り値として与えられる
@@ -126,25 +126,41 @@ newNSArray[0];
 普通の配列ですが要素数を定める必要がありません。後から、要素を追加していく事が可能です。
 
 ```objective-c
-#要素数１個の配列を作成
+要素数１個の配列を作成
 NSMutableArray* newNSMutalbeArray = [@[@"1"] mutableCopy];
 
-#ループをまわす
+ループをまわす
 for (int i=2; i < 10; i++) {
     NSString *x = [NSString stringWithFormat:@"%d", i];
 
-    #addObjectで配列の最後に追加
+    addObjectで配列の最後に追加
     [newNSMutalbeArray addObject: x];
 }
 
+配列の要素数が返ってくる
 (int)newNSMutalbeArray.count;
-    
+
+０番目の1が返ってくる
 newNSMutalbeArray[0];
 ```
 
 ###「NSDictionary」
 
 連想配列です。要素数を定める必要があります。
+
+```objective-c
+
+    要素数３つの連想配列を作成
+    NSDictionary *newDic = @{@"key1":@"わたがし",
+                             @"key2":@"りんごあめ",
+                             @"key3":@"じゃがばた"};
+    要素数が返ってくる
+    int arrayCount = (int)newDic.count;
+
+    key1のわたがしが返ってくる
+    newDic["key1"];
+
+```
 
 ###「NSMutableDictionary」
 
