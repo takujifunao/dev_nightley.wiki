@@ -108,7 +108,7 @@ objective-cには、大きく４つの配列の種類があります。
 
 ###「NSArray」
 
-普通の配列です。要素数を定める必要があります。
+普通の配列です。要素数を変更する事ができません。
 
 ```objective-c
 要素数６個の配列が作成される
@@ -123,7 +123,7 @@ newNSArray[0];
 
 ###「NSMutableArray」
 
-普通の配列ですが要素数を定める必要がありません。後から、要素を追加していく事が可能です。
+普通の配列ですが後から、要素を追加していく事が可能です。
 
 ```objective-c
 要素数１個の配列を作成
@@ -146,7 +146,7 @@ newNSMutalbeArray[0];
 
 ###「NSDictionary」
 
-連想配列です。要素数を定める必要があります。
+連想配列です。要素数を変更する事ができません。
 
 ```objective-c
 
@@ -164,7 +164,22 @@ newNSMutalbeArray[0];
 
 ###「NSMutableDictionary」
 
-連想配列です。そして、要素数を定める必要がありません。
+連想配列です。そして、要素数を変更する事が出来ます。
+
+```objective-c
+
+    NSMutableDictionary *newMutableDic = [@{@"key4":@"串カツ",
+                                            @"key5":@"焼き鳥",
+                                            @"key6":@"ビール"}
+                                          mutableCopy];
+    
+    [newMutableDic setObject:@"花火" forKey:@"key7"];
+
+    int arrayCount = (int)newMutableDic.count;
+    
+    newMutableDic[mergeStr];
+
+```
 
 ##  7.式と演算子
 ##  8.制御文（if、switch、while、for）
