@@ -226,7 +226,7 @@ newNSMutalbeArray[0];
 
 ###if文
 
-if文とは、条件分岐を行うための制御分です。
+if文とは、条件分岐を行うための制御文です。
 
 ```objective-c
 int a = 10;
@@ -241,15 +241,50 @@ else{
 
 ###switch文
 
+switch文は、複数の条件分岐を行うときに便利な制御文です。
+
 ```objective-c
 int a = 10;
-int b = 5;
-if(a > b){
+switch(a){
+    case 0:
     NSLOG(@"こんにちは");
-else{
-    NSLOG(@"こんばんは");
+    break;
+
+    case 1:
+    NSLOG(@"わーーー");
+    break;
+
+    case 10:
+    NSLOG(@"しゃーーー");
+    break;
 }
 ```
+今回は、変数aが10なので”しゃーーー”と出力されます。
+
+###while文
+
+while文とは、ある条件でのループを行うための制御文です。
+
+```objective-c
+int a = 0;
+while(a < 10){
+    NSLOG(@"こんにちは");
+    a++;
+}
+```
+今回は、”こんにちは”が10回出力されます。
+
+###for文
+
+for文とは、指定された回数だけ処理をループするための制御文です。
+
+```objective-c
+for(int i=0; i < 10; i++){
+    NSLOG(@"こんにちは");
+}
+```
+今回は、”こんにちは”が10回出力されます。
+
 
 ##  9.関数の基本的な使い方
 ##  10.総合演習
