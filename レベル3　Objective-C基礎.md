@@ -38,7 +38,7 @@ NSDate *today;
 これでtodayという変数が作成されました。
 実際には、この変数に本日の日付を格納して、プログラム内で使用します。
 
-##  3.変数と型
+##  3.変数と型とObjective-Cで扱える値
 
 先ほど、説明した変数には型と呼ばれるものがあります。
 型とは、変数の中にどんな内容のデータが入るのか？ということをあらかじめ決めておくためのルールのような物です。
@@ -111,19 +111,36 @@ objective-cには、大きく４つの配列の種類があります。
 普通の配列です。要素数を定める必要があります。
 
 ```objective-c
-要素数６個の配列が作成される
+#要素数６個の配列が作成される
 NSArray* newNSArray = @[@"はじめまして",@"こんにちは",@"こんばんは",@"久しぶり！",@"元気かい？",@"わっしょい"];
 
-6が返り値として与えられる
+６が返り値として与えられる
 (int)newNSArray.count;
 
-要素番号0の”はじめまして”が呼び出される
+要素番号０の”はじめまして”が呼び出される
 newNSArray[0];
 ```
 
 ###「NSMutableArray」
 
 普通の配列ですが要素数を定める必要がありません。後から、要素を追加していく事が可能です。
+
+```objective-c
+#要素数１個の配列を作成
+NSMutableArray* newNSMutalbeArray = [@[@"1"] mutableCopy];
+
+#ループをまわす
+for (int i=2; i < 10; i++) {
+    NSString *x = [NSString stringWithFormat:@"%d", i];
+
+    #addObjectで配列の最後に追加
+    [newNSMutalbeArray addObject: x];
+}
+
+(int)newNSMutalbeArray.count;
+    
+newNSMutalbeArray[0];
+```
 
 ###「NSDictionary」
 
@@ -133,8 +150,7 @@ newNSArray[0];
 
 連想配列です。そして、要素数を定める必要がありません。
 
-##  7.Objective-Cで扱える値
-##  8.式と演算子
-##  9.制御文（if、switch、while、for）
-##  10.関数の基本的な使い方
-##  11.総合演習
+##  7.式と演算子
+##  8.制御文（if、switch、while、for）
+##  9.関数の基本的な使い方
+##  10.総合演習
