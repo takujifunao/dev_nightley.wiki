@@ -1,6 +1,8 @@
 ##  1.Objective-Cの基本的な文法
 
-`-(void)setName:(NSString *)name;`
+```objective-c
+-(void)setName:(NSString *)name;
+```
 
 ##  2.変数
 ##  3.変数と型
