@@ -223,5 +223,33 @@ newNSMutalbeArray[0];
 * デクリメント（1減算）	`a--`（後置演算）、`--a`（前置演算）
 
 ##  8.制御文（if、switch、while、for）
+
+###if文
+
+if文とは、条件分岐を行うための制御分です。
+
+```objective-c
+int a = 10;
+int b = 5;
+if(a > b){
+    NSLOG(@"こんにちは");
+else{
+    NSLOG(@"こんばんは");
+}
+```
+今回は、aがbよりも大きいので”こんにちは”が出力されます。
+
+###switch文
+
+```objective-c
+int a = 10;
+int b = 5;
+if(a > b){
+    NSLOG(@"こんにちは");
+else{
+    NSLOG(@"こんばんは");
+}
+```
+
 ##  9.関数の基本的な使い方
 ##  10.総合演習
