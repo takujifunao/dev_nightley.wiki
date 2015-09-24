@@ -1,7 +1,30 @@
 ##  1.Objective-Cの基本的な文法
 
+### メソッドの作成
+
 ```objective-c
--(void)setName:(NSString *)name;
+-(void)newMethod:(NSString *)name;
+```
+
+返り値の型・メソッド名・引数の型・引数名
+
+の並びで記載する。
+
+### メソッドの呼び出し
+
+同じクラス内のメソッドの場合
+
+```objective-c
+[self newMethod];
+```
+
+他クラスのメソッドの場合
+
+```objective-c
+#import "otherClassName.h"
+
+otherClassName *instanceName = [[otherClassName alloc] init];
+[instanceNAme newMethod];
 ```
 
 ##  2.変数
