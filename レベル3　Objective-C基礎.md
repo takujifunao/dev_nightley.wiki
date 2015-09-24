@@ -287,4 +287,42 @@ for(int i=0; i < 10; i++){
 
 
 ##  9.関数の基本的な使い方
+
+関数とは、ほぼメソッドと同じだと認識してよいです。詳しい違いを知りたい人はコチラを参考にして下さい。
+
+[メソッドと関数の違い](http://deepfolte.hatenablog.com/entry/20080513/1210662275)
+
+### メソッドの作成
+
+```objective-c
+-(void)newMethod:(NSString *)name;
+```
+
+返り値の型・メソッド名・引数の型・引数名
+
+の並びで記載する。
+
+### メソッドの呼び出し
+
+同じクラス内のメソッドの場合
+
+```objective-c
+[self newMethod];
+```
+
+他クラスのメソッドの場合
+
+```objective-c
+#import "otherClassName.h"
+
+otherClassName *instanceName = [[otherClassName alloc] init];
+[instanceNAme newMethod];
+```
+
 ##  10.総合演習
+
+それでは、今まで学んだ事を活かして以下の課題に取り組みましょう
+
+### ループを使用して、好きな食べ物を５つ表示する（配列を使用する事）
+
+出力には、NSLOGを使用してください。
