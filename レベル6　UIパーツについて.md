@@ -156,6 +156,22 @@ UIButtonクラスは、ボタンを管理するクラスです。
 
 イベントの発生によく使われます。
 
+①UIButtonを追加する
+
+![](images/level6_04.png)
+
+②変更するUILabelを追加する
+
+![](images/level6_05.png)
+
+③プログラムに部品を接続する
+
+![](images/level6_06.png)
+
+④出来た！
+
+![](images/level6_07.png)
+
 ```objective-c
 
 //生成
@@ -203,7 +219,7 @@ switchをswitchにactionとして接続
 
 こんな感じ
 
-
+![](images/level6_08.png)
 
 ```objective-c
 
@@ -243,6 +259,8 @@ switchをswitchにactionとして接続
 sliderをIBOutlet接続でchangeSliderに接続する
 sliderをIBAction接続でchangeに接続する
 
+![](images/level6_09.png)
+
 ```objective-c
 
 #import "ButtonViewController.h"
@@ -276,6 +294,8 @@ sliderをIBAction接続でchangeに接続する
 UIDatePickerをIBOutlet接続でdatedateに接続
 
 UIDatePickerをIBAction接続でchangeDateに接続
+
+![](images/level6_10.png)
 
 ```objective-c
 
