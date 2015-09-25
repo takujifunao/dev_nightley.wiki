@@ -198,12 +198,121 @@ UITextView *tv = [[UITextView alloc] initWithFrame:CGRectMake(0, 0, 200, 200)];
 
 ## 11.オン、オフのスイッチ（UISwitch）
 
+switchをchangeSwitchにIBOutletとして接続
+switchをswitchにactionとして接続
+
+こんな感じ
+
+
+
+```objective-c
+
+#import "ButtonViewController.h"
+
+@interface ButtonViewController ()
+
+@property (weak, nonatomic) IBOutlet UILabel *label;
+@property (weak, nonatomic) IBOutlet UISwitch *changeSwitch;
+@end
+
+@implementation ButtonViewController
+
+- (void)viewDidLoad {
+    [super viewDidLoad];
+    // Do any additional setup after loading the view.
+}
+
+- (void)didReceiveMemoryWarning {
+    [super didReceiveMemoryWarning];
+    // Dispose of any resources that can be recreated.
+}
+
+- (IBAction)switch:(id)sender {
+    if(_changeSwitch.on == 0){
+        _label.text = @"aaaaaa";
+    }else{
+        _label.text = @"bbbbbb";
+    }
+}
+
+
+```
 
 ## 12.スライダーの作成（UISlider）
 
+sliderをIBOutlet接続でchangeSliderに接続する
+sliderをIBAction接続でchangeに接続する
+
+```objective-c
+
+#import "ButtonViewController.h"
+
+@interface ButtonViewController ()
+
+@property (weak, nonatomic) IBOutlet UILabel *label;
+@property (weak, nonatomic) IBOutlet UISlider *changeSlider;
+@end
+
+@implementation ButtonViewController
+
+- (void)viewDidLoad {
+    [super viewDidLoad];
+    // Do any additional setup after loading the view.
+}
+
+- (void)didReceiveMemoryWarning {
+    [super didReceiveMemoryWarning];
+    // Dispose of any resources that can be recreated.
+}
+
+- (IBAction)change:(id)sender {
+    NSLog(@"value:%f", _changeSlider.value);
+}
+
+```
 
 ## 13.日付の値を設定（UIDatePicker）
 
+UIDatePickerをIBOutlet接続でdatedateに接続
+
+UIDatePickerをIBAction接続でchangeDateに接続
+
+```objective-c
+
+#import "ButtonViewController.h"
+
+@interface ButtonViewController ()
+
+@property (weak, nonatomic) IBOutlet UIDatePicker *datedate;
+
+@end
+
+@implementation ButtonViewController
+
+- (void)viewDidLoad {
+    [super viewDidLoad];
+    // Do any additional setup after loading the view.
+}
+
+- (void)didReceiveMemoryWarning {
+    [super didReceiveMemoryWarning];
+    // Dispose of any resources that can be recreated.
+}
+
+
+- (IBAction)changeDate:(id)sender {
+    
+    UIDatePicker* myPicker = _datedate;
+    
+    NSDateFormatter *df = [[NSDateFormatter alloc]init];
+    
+    df.dateFormat = @"yyyy/MM/dd HH:mm";
+    
+    NSLog(@"%@", [df stringFromDate:myPicker.date]);
+}
+
+
+```
 
 ## 14.警告画面の表示（UIAlertController）
 
