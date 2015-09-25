@@ -34,9 +34,32 @@ animView.frame = CGRectMake(0, 0, 320, 100);
 
 ## 3.文字を表示（UILavel）
 
+UILabelクラスは、ラベルを管理するクラスです。画面に文字を表示させたい時に使用します。
+
+```objective-c
+
+// 生成例
+UILabel *label = [[UILabel alloc] init];
+
+// サイズを指定した生成例
+UILabel *label = [[UILabel alloc] initWithFrame:CGRectMake(0,0,100,30)];
+
+```
 
 ## 4.画面の表示（UIImageView）
 
+UIImageViewクラスは、画面上での画像表示を管理するクラスです。画面上に画像を表示するときに使用します。また、UIImageViewクラスにはアニメーションを行う機能もあり、複数の画像を指定してパラパラマンガみたいな表示を行うこともできます。
+
+```objective-c
+
+// 生成例
+UIImageView *iv = [[UIImageView alloc] init];
+
+// UIImageを指定した生成例
+UIImage *image = [UIImage imageNamed:@"Sample.png"];
+UIImageView *iv = [[UIImageView alloc] initWithImage:image];
+
+```
 
 ## 5.リソース画像を表示
 
