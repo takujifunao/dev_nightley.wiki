@@ -118,6 +118,37 @@ UIImageViewには複数の画像を連続して切り替えることでパラパ
 
 ## 7.NSTimerを使ったアニメーションの作成
 
+時間を指定して処理をする場合はNSTimerを使う
+
+```objective-c
+
+@interface ViewController ()
+@property (weak, nonatomic) IBOutlet UIImageView *image;
+
+@end
+
+@implementation ViewController
+
+- (void)viewDidLoad {
+    [super viewDidLoad];
+    
+    [NSTimer
+     scheduledTimerWithTimeInterval:0.1
+     target:self
+     selector:@selector(doNext:)
+     userInfo:nil
+     repeats:YES];
+    
+}
+
+- (void)doNext:(NSTimer *)timer{
+    float posY = _image.center.y;
+    posY += 5;
+    
+    _image.center = CGPointMake(_image.center.x, posY);
+}
+
+```
 
 ## 8.ボタンの配置（UIButton）
 
