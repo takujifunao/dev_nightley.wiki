@@ -1,8 +1,36 @@
 ## 1.画面の土台（UIViewクラス）
 
+UIViewは画面表示を管理するクラスです。
+画面表示を管理するクラスなので、ラベルやボタンといった各種コントロールのクラスは全てこのUIViewを継承しています。
+各種コントロール部品の最も基本的なクラスです。
 
 ## 2.簡易アニメーションの作成
 
+```objective-c
+
+UIView *animView = [[UIView alloc] initWithFrame:CGRectMake(0, 0, 320, 50)];
+
+//アニメーション開始のコンテキストを設定
+[UIView beginAnimations:nil context:nil];
+
+//アニメーションの実行時間を設定（例では2秒）
+[UIView setAnimationDuration:2.0];
+
+//アニメーションイベントを受け取るデリゲート先
+[UIView setAnimationDelegate:self];
+
+//アニメーション終了後に実行されるコールバック
+[UIView setAnimationDidStopSelector:@selector(endAnimation)];
+
+//アニメーションの詳細
+animView.frame = CGRectMake(0, 0, 320, 100);
+//...以下、アニメーションしたいものを列挙していく。
+
+
+//アニメーション開始
+[UIView commitAnimations];
+
+```
 
 ## 3.文字を表示（UILavel）
 
