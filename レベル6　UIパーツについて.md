@@ -63,8 +63,57 @@ UIImageView *iv = [[UIImageView alloc] initWithImage:image];
 
 ## 5.リソース画像を表示
 
+まず、UIImageViewを追加します。
+
+![](images/level6_01.png)
+
+そして、Images.xcassetsに画像を追加します。
+
+![](images/level6_02.png)
+
+追加したUIImageViewに画像をドラッグ＆ドロップします。
+
+![](images/level6_03.png)
+
+完成です！
 
 ## 6.パラパラアニメの作成
+
+UIImageViewには複数の画像を連続して切り替えることでパラパラアニメのように表示する機能があります．
+
+```objective-c
+
+- (void)viewDidLoad
+{
+    [super viewDidLoad];
+ 
+    CGRect rect = CGRectMake(0, 0, 128, 128);
+    UIImageView *imageView = [[UIImageView alloc]initWithFrame:rect];
+    imageView.image = [UIImage imageNamed:@"image01.png"];
+    [self.view addSubview:imageView];
+ 
+    // アニメーション用画像を配列にセット
+    NSMutableArray *imageList = [NSMutableArray array];
+    for (NSInteger i = 1; i < 4; i++) {
+        NSString *imagePath = [NSString stringWithFormat:@"image%02d.png", i];
+        UIImage *img = [UIImage imageNamed:imagePath];
+        [imageList addObject:img];
+    }
+ 
+    // アニメーション用画像をセット
+    imageView.animationImages = imageList;
+     
+    // アニメーションの速度
+    imageView.animationDuration = 0.5;
+     
+    // アニメーションのリピート回数
+    imageView.animationRepeatCount = 1;
+ 
+    // アニメーション実行
+    [imageView startAnimating];
+}
+
+```
 
 
 ## 7.NSTimerを使ったアニメーションの作成
@@ -92,4 +141,3 @@ UIImageView *iv = [[UIImageView alloc] initWithImage:image];
 
 
 ## 15.アクションシートを表示（UIActionSheet）
-
