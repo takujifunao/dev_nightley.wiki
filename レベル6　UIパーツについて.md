@@ -316,5 +316,29 @@ UIDatePickerをIBAction接続でchangeDateに接続
 
 ## 14.警告画面の表示（UIAlertController）
 
+```objective-c
 
-## 15.アクションシートを表示（UIActionSheet）
+- (void)challengeUIActionSheet{
+    
+    UIAlertController *alertController = [UIAlertController alertControllerWithTitle:@"UIAlertControllerStyle.Alert"
+                                                                             message:@"iOS8"
+                                                                      preferredStyle:UIAlertControllerStyleAlert];
+    
+    [alertController addAction:[UIAlertAction actionWithTitle:@"はい"
+                                                        style:UIAlertActionStyleDefault
+                                                      handler:^(UIAlertAction *action) {[self otherButtonPushed];}]];
+    
+    [alertController addAction:[UIAlertAction actionWithTitle:@"いいえ"
+                                                        style:UIAlertActionStyleDefault
+                                                      handler:^(UIAlertAction *action) {[self cancelButtonPushed];}]];
+    
+    [self presentViewController:alertController
+                       animated:YES
+                     completion:nil];
+    
+}
+
+- (void)cancelButtonPushed {}
+- (void)otherButtonPushed {}
+
+```
