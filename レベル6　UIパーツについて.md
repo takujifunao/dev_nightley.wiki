@@ -158,8 +158,6 @@ UIButtonクラスは、ボタンを管理するクラスです。
 
 ①UIButtonを追加する
 
-![](images/level6_04.png)
-
 ②変更するUILabelを追加する
 
 ![](images/level6_05.png)
