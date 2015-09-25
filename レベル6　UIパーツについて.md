@@ -152,11 +152,48 @@ UIImageViewには複数の画像を連続して切り替えることでパラパ
 
 ## 8.ボタンの配置（UIButton）
 
+UIButtonクラスは、ボタンを管理するクラスです。
+
+イベントの発生によく使われます。
+
+```objective-c
+
+//生成
+UIButton *btn = [UIButton buttonWithType:ボタンタイプ名];
+btn.frame = CGRectMake(0, 0, 50, 30);
+
+```
 
 ## 9.テキストフィールドの表示（UITextField）
 
+UITextFieldクラスは、テキストフィールドコントロールを管理するクラスです。
+テキストフィールドコントロールはユーザから文字や数字の入力を受け付けたい時に使用します。
+
+```objective-c
+
+// 生成例
+UITextField *tf = [[UITextField alloc] init];
+
+// サイズを指定した生成例
+UITextField *tf =
+    [[UITextField alloc] initWithFrame:CGRectMake(10, 10, 200, 30)];
+
+```
+
 
 ## 10.長い文字列の表示（UITextView）
+
+UITextViewクラスは、複数行のテキスト表示をするテキストビューコントローラを管理するクラスです。
+
+```objective-c
+
+// 生成例
+UITextView *tv = [[UITextView alloc] init];
+
+// サイズを指定した生成例
+UITextView *tv = [[UITextView alloc] initWithFrame:CGRectMake(0, 0, 200, 200)];
+
+```
 
 
 ## 11.オン、オフのスイッチ（UISwitch）
