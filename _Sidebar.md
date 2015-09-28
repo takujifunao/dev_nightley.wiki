@@ -6,3 +6,5 @@
 [レベル5　開発の基本](https://github.com/takujifunao/dev_nightley/wiki/%E3%83%AC%E3%83%99%E3%83%AB5%E3%80%80%E9%96%8B%E7%99%BA%E3%81%AE%E5%9F%BA%E6%9C%AC)
 
 [レベル6　UIパーツについて](https://github.com/takujifunao/dev_nightley/wiki/%E3%83%AC%E3%83%99%E3%83%AB6%E3%80%80UI%E3%83%91%E3%83%BC%E3%83%84%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
+
+[レベル7　機能の実装](https://github.com/takujifunao/dev_nightley/wiki/%E3%83%AC%E3%83%99%E3%83%AB7%E3%80%80%E6%A9%9F%E8%83%BD%E3%81%AE%E5%AE%9F%E8%A3%85)
