@@ -34,4 +34,4 @@
 [レベル14　iPhoneへのインストールと設定](cc)
 
 
-[レベル15　コーディングルール](cc)
+[レベル15　コーディングルール](https://github.com/takujifunao/dev_nightley/wiki/%E3%83%AC%E3%83%99%E3%83%AB15%E3%80%80%E3%82%B3%E3%83%BC%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%AB)
