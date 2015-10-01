@@ -18,5 +18,20 @@
 [レベル8　データの読み込みと保存](https://github.com/takujifunao/dev_nightley/wiki/%E3%83%AC%E3%83%99%E3%83%AB8%E3%80%80%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E8%AA%AD%E3%81%BF%E8%BE%BC%E3%81%BF%E3%81%A8%E4%BF%9D%E5%AD%98)
 
 
+[レベル9　機能実装演習](cc)
+
+[レベル10　iPhoneアプリ開発演習](cc)
+
+[レベル11　iPhoneアプリ開発の仕上げ](cc)
+
 
 [レベル12　Gitの操作方法とルール](https://github.com/takujifunao/dev_nightley/wiki/%E3%83%AC%E3%83%99%E3%83%AB12%E3%80%80Git%E3%81%AE%E6%93%8D%E4%BD%9C%E6%96%B9%E6%B3%95%E3%81%A8%E3%83%AB%E3%83%BC%E3%83%AB)
+
+
+[レベル13　OSSの導入方法](cc)
+
+
+[レベル14　iPhoneへのインストールと設定](cc)
+
+
+[レベル15　コーディングルール](cc)
